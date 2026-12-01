@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JokenPo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./arquivo.js" defer></script>
+</head>
+
+<body>
+    <div class="cointainer">
+        <h1>JokenPo</h1>
+
+        <div class="buttons">
+            <button id="rock" onclick="playHuman('rock')">&#x1F44A</button>
+            <button id="paper" onclick="playHuman('paper')">&#x1F590</button>
+            <button id="scissors" onclick="playHuman('scissors')">&#x270C</button>
+        </div>
+
+        <p class="result"></p>
+
+        <div class="pontuacao">
+            <p class="your-score">Você <span id="human-score">0</span></p>
+            <p class="vs"><b>VS</b></p>
+            <p class="machine-score"><span id="machine-score">0</span> Bot</p>
+        </div>
+
+
+    </div>
+
+
+</body>
+
+</html>
